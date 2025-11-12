@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://t20um81c8ocm"]
+
+[ext_resource type="Script" uid="uid://du5ggyag8uxqe" path="res://spaceship.gd" id="1_y3uy0"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_7g3nn"]
+
+[node name="Spaceship" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_7g3nn")
+script = ExtResource("1_y3uy0")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MeshInstance3D"]
+transform = Transform3D(0.505, 0, 0, 0, 0.505, 0, 0, 0, 0.505, -0.00808287, -0.0216117, 0.804757)
+mesh = SubResource("BoxMesh_7g3nn")
+
+[node name="Camera3D" type="Camera3D" parent="MeshInstance3D"]
+transform = Transform3D(-0.999999, 0.000583219, -0.00136475, 0.000580153, 0.999997, 0.00224133, 0.00136604, 0.00224057, -0.999997, 0, 0, 0)
+fov = 90.0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.754366, 0.656454, 0, -0.656454, 0.754366, -1.25925, 1.74103, 1.94907)
+current = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.444963, 0.895549, 0, -0.895549, 0.444963, -2.64559, 2.99105, 1.98029)
